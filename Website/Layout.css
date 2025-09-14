@@ -1,0 +1,139 @@
+/* Sideopsætning */
+
+main {
+  width: 80%;
+}
+
+main,
+header,
+footer {
+  margin: 1rem auto;
+}
+
+.footer_text {
+  width: 80%;
+  margin: auto;
+  padding: 3rem 0 1rem 0;
+}
+
+/*-----------------------------------------*/
+
+/* Opsætning af Grids */
+
+.grid_1-1,
+.grid_2-1,
+.grid_5-3,
+.grid_2-3,
+.grid_3-2,
+.grid_1-1-1,
+.grid_1-1-1-1 {
+  display: grid;
+  column-gap: 1rem;
+  row-gap: 1rem;
+}
+.grid_1-1 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.grid_2-1 {
+  grid-template-columns: 2fr 1fr;
+}
+.grid_5-3 {
+  grid-template-columns: 5fr 3fr;
+}
+.grid_2-3 {
+  grid-template-columns: 2fr 3fr;
+}
+.grid_3-2 {
+  grid-template-columns: 3fr 2fr;
+}
+.grid_1-1-1 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.grid_1-1-1-1 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/*-----------------------------------------*/
+
+/* Layout af navigationsbar */
+
+.logo {
+  margin-left: 1rem;
+  width: auto;
+  max-height: 5rem;
+}
+
+nav {
+  display: flex;
+  list-style-type: none;
+  justify-content: space-between;
+}
+
+ul {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  flex-basis: 75%;
+  justify-content: space-between;
+}
+
+/*-----------------------------------------*/
+
+/* Operativsystemer */
+
+.operativsystemer_b3 {
+  order: 1;
+}
+
+.windows_article {
+  grid-column: span 1/ -1;
+  grid-row: 1 / span 2;
+  display: grid;
+  grid-template-rows: 2fr 3fr;
+}
+
+/*-----------------------------------------*/
+
+/* Komponenter */
+
+article {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/*-----------------------------------------*/
+
+/* Galleri */
+
+.galleri1 {
+  grid-column: 1 / span 2;
+  grid-row: 1 / span 2;
+}
+
+.galleri2 {
+  grid-column: 3 / span 2;
+  grid-row: 2 / span 1;
+}
+
+.galleri3 {
+  grid-column: 3 / span 1;
+  grid-row: 1 / span 1;
+}
+
+.galleri4 {
+  grid-column: 4 / span 1;
+  grid-row: 1 / span 1;
+}
+
+.galleri5 {
+  grid-column: 2 / span 3;
+  grid-row: 3 / span 1;
+}
+
+.galleri6 {
+  grid-column: 1 / span 1;
+  grid-row: 3 / span 1;
+}
+
+/*-----------------------------------------*/
